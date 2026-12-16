@@ -6,7 +6,7 @@ This is an MVP face recognition project built with Python, OpenCV, `face_recogni
 
 - creates the `people.db` database;
 - loads people photos from the `photos/` folder;
-- converts faces into vector embeddings (encodings);
+- converts faces into vector em beddings (encodings);
 - compares detected faces with known faces in real time;
 - waits for a signal from Arduino on `COM3` before starting the camera;
 - shows the person's name on the frame or marks the face as `Unknown`.
